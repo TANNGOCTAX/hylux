@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Đăng ký tư vấn | HYLUX</title>
+  <meta name="description" content="Gửi, sửa hoặc hủy yêu cầu tư vấn với HYLUX.">
+  <link rel="icon" href="images/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Exo+2:ital,wght@1,800&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="request">
+  <a class="skip" href="#main">Đến nội dung chính</a>
+  <header class="site">
+    <div class="wrap">
+      <a href="index.html"><img src="images/logo-hylux.png" alt="HYLUX, về trang chủ"></a>
+      <nav aria-label="Menu chính">
+        <a href="index.html">Trang chủ</a>
+        <a href="ve-chung-toi.html">Về chúng tôi</a>
+        <a href="dich-vu.html">Dịch vụ</a>
+        <a href="dang-ky.html" aria-current="page">Đăng ký tư vấn</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="band">
+      <div class="wrap">
+        <h1>Đăng ký tư vấn</h1>
+        <p class="lead">Không cần tạo tài khoản. Bạn sửa hoặc hủy yêu cầu trên chính trình duyệt đã gửi.</p>
+        <div class="split top">
+          <div>
+            <h2 id="form-title">Gửi yêu cầu mới</h2>
+            <p id="status" class="note" role="status" hidden></p>
+            <form id="form">
+              <label class="wide">Dịch vụ<select id="service_slug" name="service_slug" required><option value="">Chọn dịch vụ</option></select></label>
+              <label>Họ tên<input id="full_name" name="full_name" required minlength="2" maxlength="80" autocomplete="name"></label>
+              <label>Số điện thoại<input id="phone" name="phone" type="tel" required pattern="[0-9+ .]{8,15}" title="Từ 8 đến 15 ký tự, chỉ gồm số, dấu +, dấu chấm hoặc khoảng trắng" autocomplete="tel"></label>
+              <label>Công ty (không bắt buộc)<input id="company" name="company" maxlength="120" autocomplete="organization"></label>
+              <label>Ngày hẹn<input id="preferred_date" name="preferred_date" type="date" required></label>
+              <label class="wide">Bạn cần hỗ trợ gì? (không bắt buộc)<textarea id="message" name="message" maxlength="1000"></textarea></label>
+              <div class="row wide"><button class="btn gold" id="submit">Gửi yêu cầu</button><button type="button" class="btn line" id="cancel" hidden>Bỏ qua</button></div>
+            </form>
+          </div>
+          <div>
+            <h2>Yêu cầu của bạn</h2>
+            <ul class="requests" id="list"><li>Đang tải…</li></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap">
+      <img class="mark" src="images/logo-hylux.png" alt="Logo HYLUX">
+      <div>
+        <p>Công ty TNHH Công nghệ HYLUX</p>
+        <p>Khu vực hoạt động: Quận 7, TP.HCM</p>
+        <p>Website là đồ án cuối khóa. Vui lòng nhập thông tin thử nghiệm.</p>
+      </div>
+      <ul>
+        <li><a href="index.html">Trang chủ</a></li>
+        <li><a href="ve-chung-toi.html">Về chúng tôi</a></li>
+        <li><a href="dich-vu.html">Dịch vụ</a></li>
+        <li><a href="dang-ky.html">Đăng ký tư vấn</a></li>
+      </ul>
+    </div>
+  </footer>
+  <script src="js/config.js"></script>
+  <script src="js/db.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
