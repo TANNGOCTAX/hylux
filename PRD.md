@@ -39,8 +39,8 @@ Chủ doanh nghiệp nhỏ và vừa, người phụ trách vận hành. Họ mu
 - [x] Các trang liên kết với nhau qua menu
 - [x] Dịch vụ được đọc từ Supabase
 - [x] Thêm, sửa, xóa yêu cầu thành công và còn dữ liệu sau khi tải lại trang
-- [ ] Mã nguồn ở GitHub chế độ Public
-- [ ] Website chạy trên GitHub Pages
+- [x] Mã nguồn ở GitHub chế độ Public
+- [x] Website chạy trên GitHub Pages
 
 ## 7. Ngoài phạm vi
 Thanh toán, trang quản trị, gửi email tự động.
