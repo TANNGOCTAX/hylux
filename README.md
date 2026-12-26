@@ -12,7 +12,7 @@
 | [PRD.md](PRD.md) | Yêu cầu sản phẩm: làm gì, cho ai, khi nào là xong |
 | [DESIGN.md](DESIGN.md) | Quy ước giao diện: logo, màu, chữ, thành phần |
 | README.md | Giới thiệu, cách chạy và cách deploy |
-| [BAO_CAO_HYLUX.docx](BAO_CAO_HYLUX.docx) | Báo cáo đồ án |
+| [Báo cáo (PDF)](NOP_DO_AN_BuiNgocKimHuyen_AVC1_318C7N.pdf) · [Báo cáo (Word)](NOP_DO_AN_BuiNgocKimHuyen_AVC1_318C7N.docx) | Báo cáo đồ án |
 
 ## Công nghệ
 HTML, CSS, JavaScript · Supabase (PostgreSQL) · Google Map nhúng · GitHub Pages
